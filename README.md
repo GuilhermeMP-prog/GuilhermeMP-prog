@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://media1.tenor.com/m/kCv3yMPlEsAAAAAC/ilikemen.gif" width="280">
-</div>
-
 <h1 align="center">Guilherme Matos</h1>
 
 <p align="center">
@@ -22,9 +18,6 @@ I explore how technology can improve strategic thinking in <b>(Re)insurance</b> 
 ---
 
 ### 📊 Interests
-<div align="center">
-  <img src="https://media1.tenor.com/m/AKDX9cBszr4AAAAd/heladisita-the-rock.gif" width="280">
-</div>
 - Financial Modeling  
 - Risk Management  
 - Data Analysis  
